@@ -1,0 +1,11 @@
+control,method,stratum,queries,delta
+parent_crop,frozen_aligned_text,spatial_relation,535,0.07352024922118379
+parent_crop,frozen_aligned_text,ocr_lexical_overlap,836,0.11523125996810207
+parent_crop,frozen_aligned_text,numeric_query,106,0.0880503144654088
+parent_crop,frozen_aligned_text,appearance_query,39,-0.017094017094017092
+parent_crop,frozen_aligned_text,many_candidates,666,0.07907907907907907
+frozen_aligned_geometry,frozen_aligned_text,spatial_relation,535,0.060436137071651096
+frozen_aligned_geometry,frozen_aligned_text,ocr_lexical_overlap,836,0.1084529505582137
+frozen_aligned_geometry,frozen_aligned_text,numeric_query,106,0.07232704402515723
+frozen_aligned_geometry,frozen_aligned_text,appearance_query,39,-0.04273504273504273
+frozen_aligned_geometry,frozen_aligned_text,many_candidates,666,0.07607607607607607

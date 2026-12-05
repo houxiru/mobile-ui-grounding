@@ -1,0 +1,14 @@
+{
+  "easyocr": "1.7.2",
+  "languages": [
+    "en"
+  ],
+  "confidence_min": 0.3,
+  "readtext_options": "EasyOCR 1.7.2 defaults, detail=1, paragraph=False",
+  "weights_sha256": {
+    "craft_mlt_25k.pth": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+    "english_g2.pth": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8"
+  },
+  "coordinate_space": "normalized screenshot xyxy",
+  "labels_or_queries_used": false
+}

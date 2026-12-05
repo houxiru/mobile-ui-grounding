@@ -1,0 +1,38 @@
+{
+  "version": "final_context_exploration_v1",
+  "train_queries": 2000,
+  "development_queries": 300,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "joint_capacity",
+    "joint_ocr",
+    "frozen_capacity",
+    "frozen_ocr",
+    "frozen_aligned_geometry",
+    "frozen_aligned_text"
+  ],
+  "epochs": 10,
+  "batch": 16,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "base_learning_rate": 1e-05,
+  "standard_head_learning_rate": 0.0001,
+  "aligned_head_learning_rate": 0.001,
+  "training": "one original view per query, target-index cross entropy",
+  "selection": "maximum development top1 over epochs 1..10; earliest tie; also report fixed epoch 10",
+  "frozen_base": "requires_grad=False and eval mode including dropout throughout training",
+  "candidate_policy": "original boxes, ordering and labels unchanged; no detector or perturbations",
+  "clip_training": false,
+  "ocr_training": false,
+  "test_split_used": false,
+  "attention_dim": 64,
+  "residual_temperature": 0.07,
+  "ocr_neighbors": 12,
+  "aligned_attention": "existing CLIP cosine + train-only IDF lexical overlap + number match + relation compatibility + learned correction",
+  "aligned_gate": "content-conditioned sigmoid gate times bounded tanh residual; zero initialized score",
+  "aligned_control": "same architecture/init/lr; remove semantic, lexical and numeric channels 0..6"
+}

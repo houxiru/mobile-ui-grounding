@@ -1,0 +1,47 @@
+{
+  "version": "fixed_candidates_2k_v1",
+  "train_sizes": [
+    200,
+    2000
+  ],
+  "development_queries": 300,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "methods": [
+    "crop",
+    "crop_adapter",
+    "ocr_layout_attention"
+  ],
+  "epochs": 10,
+  "batch": 16,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "training": "original single-view target-index cross entropy",
+  "shuffle": "cumulative Python random.shuffle, same as original train.py",
+  "selection": "maximum top1 accuracy on all 300 development queries, earliest tie",
+  "candidate_policy": "original annotation boxes and order unchanged for each query",
+  "candidate_perturbation": false,
+  "detector_proposals": false,
+  "dedup": false,
+  "consistency": false,
+  "clip": "openai/clip-vit-base-patch32",
+  "clip_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "neighbors": 12,
+  "attention_dim": 64,
+  "relative_features": 16,
+  "residual_temperature": 0.07,
+  "easyocr": "1.7.2",
+  "ocr_languages": [
+    "en"
+  ],
+  "ocr_confidence_min": 0.3,
+  "ocr_options": "readtext defaults, detail=1, paragraph=False",
+  "encoder_training": false,
+  "ocr_training": false,
+  "test_split_used": false,
+  "hyperparameter_search": false
+}
